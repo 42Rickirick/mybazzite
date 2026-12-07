@@ -13,3 +13,5 @@ dms --version
 
 # Don't leave repos enabled in the final image
 dnf5 -y copr disable avengemedia/dms
+
+systemctl --global add-wants niri.service dms.service
